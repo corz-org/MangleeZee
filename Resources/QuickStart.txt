@@ -1,0 +1,78 @@
+
+     #####    ###     ##  ### ########             ###     ##  ###    ###TM
+   #######  #######   ####### ########           #######   #######  #######
+  ###      ###   ###  ###         ###           ###   ###  ###     ###   ##
+  ###      ###   ###  ##       ###              ###   ###  ##      ###   ##
+   #######  #######   ##      ########    ###    #######   ##        ######
+     #####    ###     ##      ########    ###      ###     ##           ###
+                                                                     #####
+
+  Welcome to MangleeZee.
+  A truly dangerous renaming utility, for Windows..
+
+
+  Quick Start:
+
+      There is no installer. Simply place MangleeZee.exe wherever you like,
+      and then click it.
+
+      MangleeZee does not use the Windows registry. All setting are stored in
+      a plain text ini file.
+
+
+
+  Portable Install:
+
+    If there is a MangleeZee.ini next to MangleeZee.exe, it switches to
+    portable mode. There are two ways to do this..
+
+
+    Easy version:
+
+      Run..
+
+          MangleeZee.exe portable
+
+      This special switch instructs MangleeZee to drop a fresh ini file right
+      next to itself. You're done!
+
+      Use the 'Run' command: Start/Win + R, then drop in MangleeZee.exe, type.
+
+
+    Regular version:
+
+      Click MangleeZee.exe
+      (or double-click, if you have an old fashioned setup)
+
+      Then copy your MangleeZee.ini from here (XP)..
+
+          C:\Documents and Settings\<Username>\Application Data\corz\MangleeZee
+
+      On Vista/7/8/etc., here..
+
+          C:\Users\<Username>\AppData\Roaming\corz\MangleeZee
+
+      ..to the same folder as MangleeZee.exe.
+
+  From then on, MangleeZee will use the local ini file. Copy both files to
+  wherever you need them, DVD-R, flash drive, or wherever.
+
+  You can run it this way on your regular system, too, even multiple copies.
+
+
+      NOTE: if you are copying these files to a read-only
+            location, remember to first set your preferences!
+
+
+
+  If you need help, get stuck, want to make a suggestion, or just want loads
+  more information about MangleeZee, see here..
+
+      http://corz.org/windows/software/mangleezee/
+
+  Have fun!
+
+  ;o)
+  
+  mail: software @ the usual domain
+
