@@ -4,8 +4,8 @@
 
 <a name="MangleeZee-features-link"></a><a href="https://corz.org/windows/software/mangleezee/" title="click here to check out MangleeZee's features"><img src="https://corz.org/windows/software/mangleezee/img/MangleeZee_logo_256.png" alt="MangleeZee logo, in large 256 pixel size." title="Does this logo suggest a devillish streak? Good! I mean, which part of 'Mangle' needs clarification?" /></a>
 
-<h4>Recursive, intuitive batch rename for Windows.<br/>
-A <em>truly dangerous renaming utility</em>.</h4>
+<h4>A <em>truly dangerous renaming utility</em>.<br/>
+Recursive, intuitive batch rename for Windows.</h4>
 
 <p>MangleeZee aims to be a brain-dead simple to use, hair-raisingly powerful and totally intuitive, and mostly succeeds in all three goals. There's one simple window, and no dialogs. You drop folders (or files) in, tell MangleeZee what you would like done, and it's done. And that's it.
 
