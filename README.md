@@ -315,7 +315,7 @@ Make the window a little bigger.. Ahh.. There it is! Peace of Mind.
 </p>
 <div></div>
 <div>
-<img src="https://corz.org/windows/software/mangleezee/img/MangleeZee-Preferences.webp" width="426" alt="MangleeZee, with prefs.." /><br />
+<img src="https://corz.org/windows/software/mangleezee/img/MangleeZee-Preferences.webp" alt="MangleeZee, with prefs.." /><br />
 <div>
 Common preferences now have thier own window. More to come!
 </div>
